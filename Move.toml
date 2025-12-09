@@ -1,0 +1,11 @@
+[package]
+name = "aula3"
+version = "0.0.1"
+edition = "2024.beta"
+
+[addresses]
+exercicio_contador = "0x0"
+
+
+
+
